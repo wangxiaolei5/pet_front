@@ -1,0 +1,161 @@
+﻿{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "萌宠生活",
+        "enablePullDownRefresh": true,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/product-list/product-list",
+      "style": {
+        "navigationBarTitleText": "商品",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/product-detail/product-detail",
+      "style": {
+        "navigationBarTitleText": "详情",
+        "navigationBarBackgroundColor": "#EE8A74"
+      }
+    },
+    {
+      "path": "pages/cart/cart",
+      "style": {
+        "navigationBarTitleText": "购物车",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    },
+    {
+      "path": "pages/checkout/checkout",
+      "style": {
+        "navigationBarTitleText": "结算",
+        "navigationBarBackgroundColor": "#EE8A74"
+      }
+    },
+    {
+      "path": "pages/order-list/order-list",
+      "style": {
+        "navigationBarTitleText": "订单",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    },
+    {
+      "path": "pages/returns/index",
+      "style": {
+        "navigationBarTitleText": "售后",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    },
+    {
+      "path": "pages/pet-profile/pet-profile",
+      "style": {
+        "navigationBarTitleText": "档案",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    },
+    {
+      "path": "pages/reminders/index",
+      "style": {
+        "navigationBarTitleText": "提醒",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    },
+    {
+      "path": "pages/hospital-list/hospital-list",
+      "style": {
+        "navigationBarTitleText": "服务",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/appointment/appointment",
+      "style": {
+        "navigationBarTitleText": "预约",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    },
+    {
+      "path": "pages/address/address",
+      "style": {
+        "navigationBarTitleText": "地址",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    },
+    {
+      "path": "pages/coupons/index",
+      "style": {
+        "navigationBarTitleText": "优惠券",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    },
+    {
+      "path": "pages/user/user",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/admin-tools/index",
+      "style": {
+        "navigationBarTitleText": "调试",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    },
+    {
+      "path": "pages/dev-login/index",
+      "style": {
+        "navigationBarTitleText": "联调登录",
+        "navigationBarBackgroundColor": "#F2A08B"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#97A0AE",
+    "selectedColor": "#FF8A3D",
+    "backgroundColor": "#FFFCF8",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar-cute/home.png",
+        "selectedIconPath": "static/tabbar-cute/home-active.png"
+      },
+      {
+        "pagePath": "pages/product-list/product-list",
+        "text": "商品",
+        "iconPath": "static/tabbar-cute/shop.png",
+        "selectedIconPath": "static/tabbar-cute/shop-active.png"
+      },
+      {
+        "pagePath": "pages/hospital-list/hospital-list",
+        "text": "服务",
+        "iconPath": "static/tabbar-cute/service.png",
+        "selectedIconPath": "static/tabbar-cute/service-active.png"
+      },
+      {
+        "pagePath": "pages/user/user",
+        "text": "我的",
+        "iconPath": "static/tabbar-ios/user.png",
+        "selectedIconPath": "static/tabbar-ios/user-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "萌宠生活",
+    "navigationBarBackgroundColor": "#EE8A74",
+    "backgroundColor": "#F7F8FA"
+  }
+}
